@@ -1047,4 +1047,12 @@ print("Final Gradio application created successfully!")
 
 if __name__ == "__main__":
     final_app.queue()
-    final_app.launch(server_name=os.getenv("HOST", "127.0.0.1"), server_port=int(os.getenv("PORT", "7860")), share=False, css=HEALTH_CSS, theme=gr.themes.Base())
+
+    final_app.launch(
+        server_name=os.getenv("HOST", "127.0.0.1"),
+        server_port=int(os.getenv("PORT", "7860")),
+        share=False,
+        inbrowser=True,
+        css=HEALTH_CSS,
+        theme=gr.themes.Base()
+    )
